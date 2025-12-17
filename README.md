@@ -1,29 +1,45 @@
 # Satellite-Based Land Classification Using Deep Learning
 
-This project focuses on land cover classification from satellite imagery using deep learning techniques.
-It applies Convolutional Neural Networks (CNN) and transfer learning with ResNet to classify satellite images
-into different land-use categories. The project demonstrates practical skills in computer vision, deep learning,
-and model evaluation.
+This project explores how deep learning can be used to automatically classify land-use patterns from satellite imagery. Using convolutional neural networks and transfer learning, the system learns visual patterns in remote sensing data to distinguish between different land cover types.
 
-## Project Overview
+The project demonstrates an end-to-end computer vision workflow — from model design and training to performance comparison — with a strong focus on real-world remote sensing applications.
 
-- Implemented CNN models from scratch for satellite image classification
-- Applied transfer learning using ResNet architecture
-- Compared model performance across architectures
-- Demonstrated real-world application of deep learning for remote sensing
+---
 
-## Models Used
+## Why This Project Matters
 
-- Custom Convolutional Neural Network (CNN)
-- ResNet (Transfer Learning)
+Satellite imagery plays a critical role in agriculture monitoring, urban planning, environmental protection, and disaster response. Manual land classification is time-consuming and error-prone. This project shows how deep learning can automate and scale land-use classification with high accuracy.
+
+---
+
+## Project Highlights
+
+- Built a custom CNN model from scratch to learn spatial features from satellite images  
+- Applied transfer learning using ResNet to improve performance with limited data  
+- Compared model architectures to understand trade-offs in accuracy and training efficiency  
+- Demonstrated practical use of deep learning in geospatial and remote sensing domains  
+
+---
+
+## Models Implemented
+
+- **Custom Convolutional Neural Network (CNN)**  
+  Designed and trained to extract hierarchical spatial features directly from satellite images.
+
+- **ResNet (Transfer Learning)**  
+  Leveraged a pretrained ResNet architecture to improve generalization and convergence speed.
+
+---
 
 ## Tools and Technologies
 
-- Python
-- Jupyter Notebook
-- TensorFlow / Keras
-- NumPy, Pandas
-- Matplotlib
+- Python  
+- Jupyter Notebook  
+- TensorFlow / Keras  
+- NumPy, Pandas  
+- Matplotlib  
+
+---
 
 ## Repository Structure
 
